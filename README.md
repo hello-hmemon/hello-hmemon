@@ -1,16 +1,29 @@
-## Hi there 👋
+# HM Emon
 
-<!--
-**hello-hmemon/hello-hmemon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Open-source contributor · Android customization · AI-powered tools**
 
-Here are some ideas to get you started:
+I enjoy exploring software, improving existing projects, and building practical tools with AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+| Project | Description |
+|---|---|
+| [Mihon](https://github.com/hello-hmemon/mihon) | A customized Mihon fork with experimental features and improvements. |
+| [BanglaManga Extension](https://github.com/hello-hmemon/banglamanga-repo) | Independent extension repository for reading Bangla manga in Mihon-compatible apps. |
+| [Extensions Source](https://github.com/hello-hmemon/extensions-source) | Extension development and source-code contributions. |
+
+
+### Interests
+
+- Android applications and customization
+- Open-source development
+- AI-assisted development
+- Automation and practical software tools
+
+### Find me
+
+- GitHub: [@hello-hmemon](https://github.com/hello-hmemon)
+
+---
+
+<sub>Building, experimenting, and learning — one project at a time.</sub>
