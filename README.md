@@ -2,8 +2,6 @@
 
 **Open-source contributor · Android customization · AI-powered tools**
 
-I enjoy exploring software, improving existing projects, and building practical tools with AI.
-
 ### Projects
 
 | Project | Description |
