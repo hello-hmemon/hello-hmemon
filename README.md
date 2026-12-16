@@ -8,7 +8,7 @@ I enjoy exploring software, improving existing projects, and building practical 
 
 | Project | Description |
 |---|---|
-| [Mihon](https://github.com/hello-hmemon/mihon) | A customized Mihon fork with experimental features and improvements. |
+| [Mihon](https://github.com/hello-hmemon/mihon) | A personal Mihon fork focused on customization, feature development, and improvements. |
 | [BanglaManga Extension](https://github.com/hello-hmemon/banglamanga-repo) | Independent extension repository for reading Bangla manga in Mihon-compatible apps. |
 | [Extensions Source](https://github.com/hello-hmemon/extensions-source) | Extension development and source-code contributions. |
 
